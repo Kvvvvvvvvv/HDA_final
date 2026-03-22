@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlucoZap - Service Status</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        .status-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .status-card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            border-left: 5px solid #ccc;
+            transition: all 0.3s ease;
+        }
+        .status-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .status-card.success { border-left-color: #4CAF50; }
+        .status-card.warning { border-left-color: #FF9800; }
+        .status-card.error { border-left-color: #f44336; }
+        .service-name {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .service-port {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+        .status-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+            color: white;
+        }
+        .status-badge.running { background: #4CAF50; }
+        .status-badge.loading { background: #FF9800; }
+        .status-badge.error { background: #f44336; }
+        .details {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .check-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            margin-top: 10px;
+            transition: background 0.3s;
+        }
+        .check-btn:hover { background: #5568d3; }
+        .loading-spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .info-box {
+            background: #e3f2fd;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 30px;
+            border-left: 5px solid #2196F3;
+        }
+        .info-box h3 {
+            color: #1976D2;
+            margin-bottom: 10px;
+        }
+        .info-box p {
+            color: #555;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🩺 GlucoZap Platform Status</h1>
+        <p class="subtitle">Real-time monitoring of all AI health analysis services</p>
+        
+        <div class="status-grid">
+            <!-- Acanthosis Detection -->
+            <div class="status-card" id="acanthosis">
+                <div class="service-name">Acanthosis Detection</div>
+                <div class="service-port">Port 8000</div>
+                <div class="status-content">
+                    <span class="loading-spinner"></span> Checking...
+                </div>
+                <button class="check-btn" onclick="checkService('http://localhost:8000/health', 'acanthosis')">Check Now</button>
+            </div>
+
+            <!-- BMI Classification -->
+            <div class="status-card" id="bmi">
+                <div class="service-name">BMI Classification</div>
+                <div class="service-port">Port 8001</div>
+                <div class="status-content">
+                    <span class="loading-spinner"></span> Checking...
+                </div>
+                <button class="check-btn" onclick="checkService('http://localhost:8001/health', 'bmi')">Check Now</button>
+            </div>
+
+            <!-- Face Stress Detection -->
+            <div class="status-card" id="stress">
+                <div class="service-name">Face Stress Detection</div>
+                <div class="service-port">Port 8002</div>
+                <div class="status-content">
+                    <span class="loading-spinner"></span> Checking...
+                </div>
+                <button class="check-btn" onclick="checkService('http://localhost:8002/health', 'stress')">Check Now</button>
+            </div>
+
+            <!-- Diabetes Questionnaire -->
+            <div class="status-card" id="questionnaire">
+                <div class="service-name">Diabetes Questionnaire</div>
+                <div class="service-port">Port 8003</div>
+                <div class="status-content">
+                    <span class="loading-spinner"></span> Checking...
+                </div>
+                <button class="check-btn" onclick="checkService('http://localhost:8003/health', 'questionnaire')">Check Now</button>
+            </div>
+
+            <!-- Retinopathy Detection -->
+            <div class="status-card" id="retinopathy">
+                <div class="service-name">Retinopathy Detection</div>
+                <div class="service-port">Port 8004</div>
+                <div class="status-content">
+                    <span class="loading-spinner"></span> Checking...
+                </div>
+                <button class="check-btn" onclick="checkService('http://localhost:8004/health', 'retinopathy')">Check Now</button>
+            </div>
+
+            <!-- Medical Report Bot -->
+            <div class="status-card" id="medical-bot">
+                <div class="service-name">Medical Report Bot</div>
+                <div class="service-port">Port 8005</div>
+                <div class="status-content">
+                    <span class="loading-spinner"></span> Checking...
+                </div>
+                <button class="check-btn" onclick="checkService('http://localhost:8005/health', 'medical-bot')">Check Now</button>
+            </div>
+
+            <!-- Frontend -->
+            <div class="status-card" id="frontend">
+                <div class="service-name">Next.js Frontend</div>
+                <div class="service-port">Port 3000 / 3003</div>
+                <div class="status-content">
+                    <span class="loading-spinner"></span> Checking...
+                </div>
+                <button class="check-btn" onclick="checkService('http://localhost:3003', 'frontend')">Check Now</button>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <h3>ℹ️ About This Page</h3>
+            <p>
+                This status page shows the real-time health of all GlucoZap microservices. 
+                The frontend is currently compiling (Next.js 15 development build). 
+                Once ready, you can access the main application at <strong>http://localhost:3003</strong>.
+                All backend services should be operational and ready to process health analysis requests.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        async function checkService(url, serviceId) {
+            const card = document.getElementById(serviceId);
+            const contentDiv = card.querySelector('.status-content');
+            
+            try {
+                const response = await fetch(url, { mode: 'no-cors' });
+                
+                // For no-cors requests, if we get here, the service is up
+                updateStatus(card, 'running', 'Service Running ✅');
+            } catch (error) {
+                updateStatus(card, 'error', 'Service Unavailable ❌');
+            }
+        }
+
+        function updateStatus(card, status, text) {
+            card.className = `status-card ${status}`;
+            card.querySelector('.status-content').innerHTML = text;
+        }
+
+        // Auto-check all services on load
+        window.onload = function() {
+            setTimeout(() => checkService('http://localhost:8000/health', 'acanthosis'), 500);
+            setTimeout(() => checkService('http://localhost:8001/health', 'bmi'), 1000);
+            setTimeout(() => checkService('http://localhost:8002/health', 'stress'), 1500);
+            setTimeout(() => checkService('http://localhost:8003/health', 'questionnaire'), 2000);
+            setTimeout(() => checkService('http://localhost:8004/health', 'retinopathy'), 2500);
+            setTimeout(() => checkService('http://localhost:8005/health', 'medical-bot'), 3000);
+            setTimeout(() => checkService('http://localhost:3003', 'frontend'), 3500);
+        };
+    </script>
+</body>
+</html>

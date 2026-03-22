@@ -1,0 +1,44 @@
+
+> GlucoZap@0.1.0 dev
+> next dev
+
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\keert\package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\package-lock.json
+
+   ▲ Next.js 15.5.2
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.56.1:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1594ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ○ Compiling / ...
+ ⨯ ./app/page.tsx
+Module not found: Package path ./next is not exported from package C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline (see exports field in C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline\package.json)
+
+https://nextjs.org/docs/messages/module-not-found
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./app/page.tsx
+Module not found: Package path ./next is not exported from package C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline (see exports field in C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline\package.json)
+
+https://nextjs.org/docs/messages/module-not-found
+ ⨯ ./app/page.tsx
+Module not found: Package path ./next is not exported from package C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline (see exports field in C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline\package.json)
+
+https://nextjs.org/docs/messages/module-not-found
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./app/page.tsx
+Module not found: Package path ./next is not exported from package C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline (see exports field in C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline\package.json)
+
+https://nextjs.org/docs/messages/module-not-found
+ GET / 500 in 257ms
+ GET / 500 in 15ms

@@ -1,0 +1,109 @@
+
+> GlucoZap@0.1.0 dev
+> next dev
+
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\keert\package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\package-lock.json
+
+   ▲ Next.js 15.5.2
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.56.1:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1623ms
+ ○ Compiling / ...
+ ⨯ ./app/page.tsx
+Module not found: Package path . is not exported from package C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline (see exports field in C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline\package.json)
+
+https://nextjs.org/docs/messages/module-not-found
+ ⨯ ./app/page.tsx
+Module not found: Package path . is not exported from package C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline (see exports field in C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline\package.json)
+
+https://nextjs.org/docs/messages/module-not-found
+ ⨯ ./app/page.tsx
+Module not found: Package path . is not exported from package C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline (see exports field in C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline\package.json)
+
+https://nextjs.org/docs/messages/module-not-found
+ GET / 500 in 3434ms
+ ✓ Compiled /_error in 242ms (591 modules)
+ ✓ Compiled in 189ms (591 modules)
+ ✓ Compiled in 212ms (591 modules)
+ ✓ Compiled in 181ms (591 modules)
+ ✓ Compiled in 184ms (591 modules)
+ ✓ Compiled in 173ms (591 modules)
+ ✓ Compiled in 173ms (591 modules)
+ ✓ Compiled in 165ms (591 modules)
+ ✓ Compiled in 162ms (591 modules)
+ ✓ Compiled in 180ms (591 modules)
+ ✓ Compiled in 170ms (591 modules)
+ ✓ Compiled in 169ms (591 modules)
+ ✓ Compiled in 169ms (591 modules)
+ ✓ Compiled in 183ms (591 modules)
+ ✓ Compiled in 165ms (591 modules)
+ ✓ Compiled in 168ms (591 modules)
+ ✓ Compiled in 171ms (591 modules)
+ ✓ Compiled in 173ms (591 modules)
+ ✓ Compiled in 206ms (591 modules)
+ ✓ Compiled in 176ms (591 modules)
+ ✓ Compiled in 186ms (591 modules)
+ ✓ Compiled in 176ms (591 modules)
+ ✓ Compiled in 177ms (591 modules)
+ ✓ Compiled in 170ms (591 modules)
+ ✓ Compiled in 175ms (591 modules)
+ ✓ Compiled in 168ms (591 modules)
+ ✓ Compiled in 166ms (591 modules)
+ ✓ Compiled in 172ms (591 modules)
+ ✓ Compiled in 176ms (591 modules)
+ ✓ Compiled in 173ms (591 modules)
+ ✓ Compiled in 184ms (591 modules)
+ ✓ Compiled in 180ms (591 modules)
+ ✓ Compiled in 181ms (591 modules)
+ ✓ Compiled in 178ms (591 modules)
+ ✓ Compiled in 173ms (591 modules)
+ ✓ Compiled in 170ms (591 modules)
+ ✓ Compiled in 170ms (591 modules)
+ ✓ Compiled in 171ms (591 modules)
+ ✓ Compiled in 173ms (591 modules)
+ ✓ Compiled in 168ms (591 modules)
+ ✓ Compiled in 166ms (591 modules)
+ ⨯ ./app/page.tsx
+Module not found: Package path ./next is not exported from package C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline (see exports field in C:\Users\keert\OneDrive\Desktop\HDA\GlucoZap\website\node_modules\@splinetool\react-spline\package.json)
+
+https://nextjs.org/docs/messages/module-not-found
+ ✓ Compiled in 1125ms (610 modules)
+ GET / 500 in 34ms
+ ✓ Compiled in 238ms (610 modules)
+ ✓ Compiled in 201ms (610 modules)
+ ✓ Compiled in 170ms (610 modules)
+ ✓ Compiled in 184ms (610 modules)
+ ✓ Compiled in 376ms (610 modules)
+ ✓ Compiled in 180ms (610 modules)
+ ✓ Compiled in 177ms (610 modules)
+ ✓ Compiled in 177ms (610 modules)
+ ✓ Compiled in 172ms (610 modules)
+ ✓ Compiled in 174ms (610 modules)
+ ✓ Compiled in 168ms (610 modules)
+ ✓ Compiled in 170ms (610 modules)
+ ✓ Compiled in 167ms (610 modules)
+ ✓ Compiled in 176ms (610 modules)
+ ✓ Compiled in 167ms (610 modules)
+ ✓ Compiled in 172ms (610 modules)
+ ✓ Compiled in 180ms (610 modules)
+ ✓ Compiled in 172ms (610 modules)
+ ✓ Compiled in 173ms (610 modules)
+ ✓ Compiled in 174ms (610 modules)
+ ✓ Compiled in 173ms (610 modules)
+ ✓ Compiled in 183ms (610 modules)
+ ✓ Compiled in 176ms (610 modules)
+ ✓ Compiled in 171ms (610 modules)
+ ✓ Compiled in 168ms (610 modules)
+ ✓ Compiled in 175ms (610 modules)
+ ✓ Compiled in 183ms (610 modules)
+ ✓ Compiled in 174ms (610 modules)
+ ✓ Compiled in 180ms (610 modules)
+ ✓ Compiled in 177ms (610 modules)

@@ -5,7 +5,9 @@ import joblib
 import uvicorn
 
 # Load trained pipeline
-pipeline = joblib.load(r"C:\Users\Dell\Documents\GitHub\GlucoZap\backend\Diabetes_Questionnaire\diabetes_risk_model.pkl")
+import os
+model_path = os.path.join(os.path.dirname(__file__), "diabetes_risk_model.pkl")
+pipeline = joblib.load(model_path)
 
 app = FastAPI(title="Diabetes Risk Predictor API")
 

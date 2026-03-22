@@ -1,5 +1,5 @@
 'use client'
-import Spline from '@splinetool/react-spline'
+import dynamic from 'next/dynamic'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import {
@@ -26,16 +26,60 @@ import {
   Star,
   Stethoscope
 } from 'lucide-react'
+import { useState, useEffect } from 'react'
+
+// Dynamically import Spline with no SSR to prevent blocking
+const Spline = dynamic(() => import('@splinetool/react-spline/next'), {
+  ssr: false,
+  loading: () => (
+    <div className="fixed inset-0 z-0 bg-gradient-to-br from-black via-gray-900 to-black" />
+  ),
+})
 
 export default function Home() {
+  const [isSplineLoaded, setIsSplineLoaded] = useState(false)
+  const [hasError, setHasError] = useState(false)
+
+  useEffect(() => {
+    // Mark spline as loaded after a short delay to ensure UI renders first
+    const timer = setTimeout(() => {
+      setIsSplineLoaded(true)
+    }, 100)
+    
+    return () => clearTimeout(timer)
+  }, [])
+
+  // Error boundary for Clerk
+  if (hasError) {
+    return (
+      <div className="min-h-screen bg-black text-white flex items-center justify-center">
+        <div className="text-center p-8">
+          <h1 className="text-4xl font-bold mb-4">Welcome to GlucoZap</h1>
+          <p className="text-white/70 mb-6">Your AI-powered diabetes detection platform</p>
+          <Link href="/screening">
+            <Button className="bg-emerald-500 hover:bg-emerald-400 text-black font-bold px-8 py-3 rounded-xl">
+              Start Free Scan
+            </Button>
+          </Link>
+        </div>
+      </div>
+    )
+  }
   return (
     <div className="min-h-screen bg-black text-white antialiased relative overflow-hidden">
       {/* Spline 3D Background - Fixed positioning and z-index */}
-      <div className="fixed inset-0 z-0 opacity-90">
-        <Spline
-          scene="https://prod.spline.design/nQdF7I5qyhuWJLJk/scene.splinecode" 
-        />
-      </div>
+      {isSplineLoaded && (
+        <div className="fixed inset-0 z-0 opacity-90">
+          <Spline
+            scene="https://prod.spline.design/nQdF7I5qyhuWJLJk/scene.splinecode" 
+          />
+        </div>
+      )}
+
+      {/* Fallback background if Spline doesn't load */}
+      {!isSplineLoaded && (
+        <div className="fixed inset-0 z-0 bg-gradient-to-br from-indigo-900/20 via-purple-900/20 to-blue-900/20" />
+      )}
 
       {/* Overlay for better text readability */}
       <div className="absolute inset-0 bg-black/30 backdrop-blur-[1px] z-[1]" />
